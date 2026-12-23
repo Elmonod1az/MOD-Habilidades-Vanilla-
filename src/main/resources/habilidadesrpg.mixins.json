@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "package": "com.habilidades.mixin",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": ["PlayerEntityMixin", "DamageMixin", "BlockItemMixin", "FishingMixin", "BreedingMixin",
+             "DurabilityMixin", "PotionMixin", "EnchantMixin", "BrewingMixin"],
+  "client": ["HandledScreenAccessor"],
+  "injectors": { "defaultRequire": 1 }
+}
